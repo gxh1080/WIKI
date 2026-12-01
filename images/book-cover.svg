@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280" font-family="Georgia, serif">
+  <rect width="200" height="280" fill="#24324f"/>
+  <rect x="10" y="10" width="180" height="260" fill="none" stroke="#e8c46a" stroke-width="2"/>
+  <text x="100" y="55" text-anchor="middle" font-size="20" fill="#f3efd6">The Lantern Fox</text>
+  <text x="100" y="78" text-anchor="middle" font-size="14" fill="#f3efd6">of Willowmere</text>
+  <circle cx="100" cy="160" r="45" fill="#ffd86b" opacity="0.2"/>
+  <rect x="88" y="135" width="24" height="40" rx="4" fill="#ffd86b" stroke="#5a4630" stroke-width="2"/>
+  <rect x="85" y="130" width="30" height="7" fill="#5a4630"/>
+  <path d="M100 118 Q100 108 100 130" stroke="#5a4630" stroke-width="2" fill="none"/>
+  <text x="100" y="245" text-anchor="middle" font-size="12" fill="#e8c46a">G. HAU</text>
+</svg>

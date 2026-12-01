@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#1d2b4a"/>
+  <circle cx="250" cy="40" r="18" fill="#f3efd6"/>
+  <g fill="#fff" opacity="0.8">
+    <circle cx="40" cy="30" r="1.5"/><circle cx="90" cy="55" r="1.2"/><circle cx="150" cy="25" r="1.5"/>
+    <circle cx="200" cy="70" r="1"/><circle cx="60" cy="90" r="1"/>
+  </g>
+  <rect y="175" width="300" height="45" fill="#2f4a2e"/>
+  <!-- fox body -->
+  <ellipse cx="135" cy="160" rx="45" ry="22" fill="#d9692b"/>
+  <path d="M90 160 Q55 150 50 120 Q75 140 95 150 Z" fill="#d9692b"/>
+  <path d="M50 120 Q48 112 56 116 Q60 128 62 130 Z" fill="#fff"/>
+  <circle cx="178" cy="135" r="20" fill="#d9692b"/>
+  <path d="M166 120 L170 100 L180 118 Z" fill="#d9692b"/>
+  <path d="M184 118 L192 100 L194 122 Z" fill="#d9692b"/>
+  <path d="M190 140 L208 142 L192 148 Z" fill="#fff"/>
+  <circle cx="183" cy="132" r="2.5" fill="#1b1b1b"/>
+  <circle cx="208" cy="142" r="2" fill="#1b1b1b"/>
+  <rect x="115" y="172" width="8" height="18" fill="#a9481b"/>
+  <rect x="150" y="172" width="8" height="18" fill="#a9481b"/>
+  <!-- lantern -->
+  <line x1="200" y1="148" x2="225" y2="150" stroke="#5a4630" stroke-width="3"/>
+  <circle cx="232" cy="168" r="28" fill="#ffd86b" opacity="0.25"/>
+  <rect x="222" y="152" width="20" height="28" rx="3" fill="#ffd86b" stroke="#5a4630" stroke-width="2"/>
+  <rect x="220" y="149" width="24" height="5" fill="#5a4630"/>
+</svg>
