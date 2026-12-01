@@ -1,0 +1,329 @@
+/* =========================================================
+   WikiTales - The Lantern Fox of Willowmere
+   Stylesheet for Assignment 2: Add CSS to Wiki HTML
+   Author: Gabriela Hau
+   ========================================================= */
+
+
+/* ---------- HTML tag selectors ---------- */
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #202122;
+  background-color: #f6f6f6;
+}
+
+/* Custom font: Lora (from Google Fonts) for all headings */
+h1,
+h2 {
+  font-family: "Lora", Georgia, serif;
+  font-weight: 400;
+  border-bottom: 1px solid #a2a9b1;
+}
+
+h1 {
+  font-size: 2.1em;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-top: 1.4em;
+}
+
+h3 {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.15em;
+  margin-bottom: 0.2em;
+}
+
+h4 {
+  font-size: 1em;
+  margin-bottom: 0.2em;
+  color: #54595d;
+}
+
+p {
+  margin: 0.5em 0 1em;
+}
+
+strong {
+  color: #000000;
+}
+
+em {
+  color: #3a3a3a;
+}
+
+mark {
+  background-color: #fff3b0;
+  padding: 0 2px;
+}
+
+blockquote {
+  margin: 1em 0;
+  padding: 4px 16px;
+  border-left: 4px solid #c8ccd1;
+  font-family: "Lora", Georgia, serif;
+  font-style: italic;
+  color: #3a3a3a;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #c8ccd1;
+}
+
+figcaption {
+  font-size: 0.85em;
+  color: #54595d;
+  padding: 4px;
+}
+
+main a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+main a:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- Page header ---------- */
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #a2a9b1;
+}
+
+.logo {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 0.85em;
+  color: #54595d;
+}
+
+
+/* ---------- Page layout ---------- */
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+main {
+  flex: 1;
+  padding: 20px 32px 40px;
+  background-color: #ffffff;
+  border: 1px solid #a7d7f9;
+}
+
+
+/* ---------- Navigation ---------- */
+
+nav {
+  width: 190px;
+  padding: 20px 14px;
+  font-size: 0.92em;
+  position: sticky;
+  top: 0;
+}
+
+nav h2 {
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #54595d;
+  margin-top: 0;
+  border-bottom: 1px solid #c8ccd1;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+/* Nav link color, no underline */
+nav a {
+  display: block;
+  padding: 4px 8px;
+  color: #3366cc;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* Nav hover effect */
+nav a:hover {
+  color: #ffffff;
+  background-color: #d9692b;
+}
+
+
+/* ---------- Classes ---------- */
+
+/* Class 1: short line under the article title */
+.from {
+  margin-top: 0;
+  font-size: 0.85em;
+  color: #54595d;
+}
+
+/* Class 2: infobox on the right side of the article */
+.infobox {
+  float: right;
+  width: 260px;
+  margin: 0 0 16px 20px;
+  padding: 6px;
+  font-size: 0.88em;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+}
+
+.infobox h3 {
+  margin: 4px 0 8px;
+  text-align: center;
+  font-style: italic;
+}
+
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox th {
+  width: 40%;
+  padding: 3px 6px 3px 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.infobox td {
+  padding: 3px 0;
+}
+
+/* Class 3: table of contents box */
+.toc {
+  display: inline-block;
+  padding: 8px 20px 8px 14px;
+  font-size: 0.9em;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+}
+
+.toc h2 {
+  margin: 0;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 1em;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+}
+
+.toc ol {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+/* Class 4: framed picture beside the text */
+.thumb {
+  float: right;
+  clear: right;
+  width: 300px;
+  margin: 6px 0 14px 20px;
+  padding: 4px;
+  background-color: #f8f9fa;
+  border: 1px solid #c8ccd1;
+}
+
+/* Class 5: smaller text for the reference list */
+.references {
+  font-size: 0.88em;
+}
+
+
+/* ---------- Image gallery ---------- */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+  clear: both;
+}
+
+.gallery figure {
+  padding: 8px;
+  background-color: #f8f9fa;
+  border: 1px solid #c8ccd1;
+  border-radius: 6px;
+  /* NEW CSS PROPERTIES EXPLORED: transition and transform.
+     transition makes the change animate smoothly instead of jumping,
+     and transform: scale() makes the card grow slightly on hover.
+     Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/transition */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery figure:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.gallery img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+
+/* ---------- Footer ---------- */
+
+footer {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 14px 24px 30px;
+  font-size: 0.8em;
+  color: #54595d;
+}
+
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 760px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  nav {
+    position: static;
+    width: auto;
+  }
+
+  .infobox,
+  .thumb {
+    float: none;
+    width: auto;
+    margin: 0 0 16px;
+  }
+}
