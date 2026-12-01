@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#2a3557"/>
+  <circle cx="60" cy="45" r="16" fill="#f3efd6"/>
+  <rect x="40" y="150" width="230" height="12" rx="6" fill="#5a4630"/>
+  <ellipse cx="150" cy="110" rx="48" ry="50" fill="#c9a77a"/>
+  <ellipse cx="150" cy="125" rx="30" ry="32" fill="#efe2c8"/>
+  <circle cx="130" cy="92" r="16" fill="#fff"/>
+  <circle cx="170" cy="92" r="16" fill="#fff"/>
+  <circle cx="130" cy="92" r="7" fill="#1b1b1b"/>
+  <circle cx="170" cy="92" r="7" fill="#1b1b1b"/>
+  <circle cx="130" cy="92" r="20" fill="none" stroke="#5a4630" stroke-width="3"/>
+  <circle cx="170" cy="92" r="20" fill="none" stroke="#5a4630" stroke-width="3"/>
+  <line x1="150" y1="92" x2="150" y2="92" stroke="#5a4630" stroke-width="3"/>
+  <path d="M144 104 L150 116 L156 104 Z" fill="#d9692b"/>
+  <path d="M110 70 L118 52 L128 70 Z" fill="#c9a77a"/>
+  <path d="M172 70 L182 52 L190 70 Z" fill="#c9a77a"/>
+  <path d="M138 152 L134 162 M150 155 L150 164 M162 152 L166 162" stroke="#d9692b" stroke-width="3"/>
+</svg>
