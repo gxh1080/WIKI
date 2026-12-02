@@ -12,12 +12,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
   <header>
     <span class="logo">WikiTales</span>
     <span class="tagline">The Free Encyclopedia of Imagined Stories</span>
+    <div class="page-tools">
+      <button type="button" id="lantern-btn" class="tool-button">&#128367; Light the lantern</button>
+      <label for="text-size">Text size: <span id="size-value">100%</span></label>
+      <input type="range" id="text-size" min="80" max="140" step="10" value="100">
+    </div>
   </header>
 
   <div class="layout">
@@ -45,7 +51,7 @@
 
         <!-- Infobox: summary box floated on the right, like Wikipedia's -->
         <aside class="infobox" aria-label="Story summary">
-          <h3>The Lantern Fox of Willowmere</h3>
+          <h2>The Lantern Fox of Willowmere</h2>
           <figure>
             <img src="images/book-cover.svg" alt="Book cover showing a glowing lantern on a dark blue background" width="200" height="280">
             <figcaption>Cover of the first illustrated edition</figcaption>
@@ -226,25 +232,26 @@
 
         <section id="gallery">
           <h2>Gallery</h2>
-          <p>Illustrations of the story's characters and places. Hover over a picture to enlarge it.</p>
+          <p>Illustrations of the story's characters and places. Hover over a picture to enlarge it, or click one to learn more.</p>
           <div class="gallery">
-            <figure>
+            <figure data-info="The young red fox who finds Old Josiah&#39;s lantern and becomes its keeper.">
               <img src="images/lantern-fox.svg" alt="Ember the fox carrying a lantern at night" width="300" height="220">
               <figcaption>Ember and the lantern</figcaption>
             </figure>
-            <figure>
+            <figure data-info="Ember&#39;s mentor, an elderly barn owl who watches for Wren from the sky.">
               <img src="images/thistlewick-owl.svg" alt="Professor Thistlewick, an owl with round spectacles, sitting on a branch" width="300" height="220">
               <figcaption>Professor Thistlewick</figcaption>
             </figure>
-            <figure>
+            <figure data-info="A gruff badger who distrusts foxes until he secretly follows the rescue.">
               <img src="images/bramble-badger.svg" alt="Bramble the badger standing in the snow" width="300" height="220">
               <figcaption>Bramble the badger</figcaption>
             </figure>
-            <figure>
+            <figure data-info="The dashed line traces Ember&#39;s route from Hollowpine Wood to the Old Mill Ford.">
               <img src="images/willowmere-map.svg" alt="Map of Willowmere, Hollowpine Wood and the River Lune" width="300" height="220">
               <figcaption>Map of Willowmere</figcaption>
             </figure>
           </div>
+          <p id="gallery-caption" class="gallery-caption">Click a picture above to see a description.</p>
         </section>
 
         <section id="adaptations">
