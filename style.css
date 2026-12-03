@@ -1,3 +1,4 @@
+
 /* =========================================================
    WikiTales - The Lantern Fox of Willowmere
    Stylesheet for Assignment 2: Add CSS to Wiki HTML
@@ -126,49 +127,56 @@ header {
 /* ---------- Page layout ---------- */
 
 .layout {
-  display: flex;
-  align-items: flex-start;
   max-width: 1150px;
   margin: 0 auto;
+  padding: 0 16px;
 }
 
 main {
-  flex: 1;
   padding: 20px 32px 40px;
   background-color: #ffffff;
   border: 1px solid #a7d7f9;
+  border-top: none;
 }
 
 
-/* ---------- Navigation ---------- */
+/* Each main section starts below any floated picture, and leaves room
+   for the sticky navigation bar when you jump to it from a link */
+article > section,
+#top {
+  clear: both;
+  scroll-margin-top: 60px;
+}
+
+
+/* ---------- Navigation grid ---------- */
 
 nav {
-  width: 190px;
-  padding: 20px 14px;
-  font-size: 0.92em;
   position: sticky;
   top: 0;
+  z-index: 10;
+  background-color: #ffffff;
+  border-bottom: 1px solid #a2a9b1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
 }
 
-nav h2 {
-  font-family: "Source Sans 3", Arial, sans-serif;
-  font-size: 0.85em;
-  font-weight: 600;
-  color: #54595d;
-  margin-top: 0;
-  border-bottom: 1px solid #c8ccd1;
-}
-
-nav ul {
+/* Desktop: all 9 links in one row */
+.nav-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 4px;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 6px 16px;
   list-style: none;
-  margin: 0;
-  padding-left: 0;
 }
 
 /* Nav link color, no underline */
 nav a {
   display: block;
-  padding: 4px 8px;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 0.92em;
   color: #3366cc;
   text-decoration: none;
   border-radius: 4px;
@@ -192,9 +200,7 @@ nav a:hover {
 
 /* Class 2: infobox on the right side of the article */
 .infobox {
-  float: right;
-  width: 260px;
-  margin: 0 0 16px 20px;
+  align-self: start;
   padding: 6px;
   font-size: 0.88em;
   background-color: #f8f9fa;
@@ -266,11 +272,49 @@ nav a:hover {
 }
 
 
-/* ---------- Image gallery ---------- */
+/* ---------- Grid 1: intro text + infobox ---------- */
+
+/* Desktop: wide text column on the left, fixed-width infobox on the right */
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  grid-template-areas: "text info";
+  gap: 24px;
+}
+
+.intro-text {
+  grid-area: text;
+}
+
+.intro-grid .infobox {
+  grid-area: info;
+}
+
+
+/* ---------- Grid 2: theme cards ---------- */
+
+/* Desktop: three equal columns */
+.themes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.theme-card {
+  padding: 4px 16px 8px;
+  background-color: #f8f9fa;
+  border: 1px solid #c8ccd1;
+  border-top: 4px solid #d9692b;
+  border-radius: 4px;
+}
+
+
+/* ---------- Grid 3: image gallery ---------- */
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
   margin: 16px 0;
   clear: both;
@@ -371,8 +415,7 @@ body.night-mode {
 .night-mode .tagline,
 .night-mode .from,
 .night-mode h4,
-.night-mode figcaption,
-.night-mode nav h2 {
+.night-mode figcaption {
   color: #b8c0d4;
 }
 
@@ -384,6 +427,17 @@ body.night-mode {
 .night-mode nav a:hover {
   color: #1d2742;
   background-color: #ffd86b;
+}
+
+.night-mode nav {
+  background-color: #1d2742;
+  border-color: #3a4a70;
+}
+
+.night-mode .theme-card {
+  background-color: #26325a;
+  border-color: #3a4a70;
+  border-top-color: #ffd86b;
 }
 
 .night-mode .infobox,
@@ -415,22 +469,119 @@ footer {
 }
 
 
-/* ---------- Small screens ---------- */
+/* ---------- Responsive layouts ---------- */
 
-@media (max-width: 760px) {
-  .layout {
-    flex-direction: column;
+/* Tablet (900px and narrower) */
+@media (max-width: 900px) {
+  /* Navigation: 3 columns x 3 rows */
+  .nav-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 
+  article > section,
+  #top {
+    scroll-margin-top: 130px;
+  }
+
+  /* Intro: infobox moves under the text */
+  .intro-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "text"
+      "info";
+  }
+
+  /* Themes: 2 columns, third card spans the full width */
+  .themes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .theme-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  /* Gallery: 2 columns */
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .thumb {
+    width: 240px;
+  }
+}
+
+/* Mobile (600px and narrower) */
+@media (max-width: 600px) {
+  /* Header: stack the logo, tagline and tools */
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 16px;
+  }
+
+  .page-tools {
+    margin-left: 0;
+    flex-wrap: wrap;
+  }
+
+  /* Navigation: vertical list, one link per row */
   nav {
     position: static;
-    width: auto;
   }
 
-  .infobox,
+  article > section,
+  #top {
+    scroll-margin-top: 0;
+  }
+
+  .nav-grid {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  nav a {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #eaecf0;
+  }
+
+  /* Less padding so the text gets more room */
+  .layout {
+    padding: 0;
+  }
+
+  main {
+    padding: 12px 16px 30px;
+    border-left: none;
+    border-right: none;
+  }
+
+  h1 {
+    font-size: 1.7em;
+  }
+
+  /* Contents box and side pictures use the full width */
+  .toc {
+    display: block;
+  }
+
   .thumb {
     float: none;
     width: auto;
     margin: 0 0 16px;
+  }
+
+  /* Themes and gallery: one column */
+  .themes-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-card:last-child {
+    grid-column: auto;
+  }
+
+  .gallery img {
+    height: 180px;
   }
 }
