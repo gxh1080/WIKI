@@ -26,75 +26,79 @@
     </div>
   </header>
 
+  <!-- Navigation bar: a grid that is horizontal on desktop and vertical on mobile -->
+  <nav aria-label="Page sections">
+    <ul class="nav-grid">
+      <li><a href="#top">Top</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#plot">Plot</a></li>
+      <li><a href="#characters">Characters</a></li>
+      <li><a href="#setting">Setting</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reception">Reception</a></li>
+      <li><a href="#references">References</a></li>
+    </ul>
+  </nav>
+
   <div class="layout">
-
-    <nav aria-label="Page sections">
-      <h2>On this page</h2>
-      <ul>
-        <li><a href="#top">Top</a></li>
-        <li><a href="#background">Background</a></li>
-        <li><a href="#plot">Plot</a></li>
-        <li><a href="#characters">Characters</a></li>
-        <li><a href="#setting">Setting</a></li>
-        <li><a href="#themes">Themes</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#reception">Reception</a></li>
-        <li><a href="#references">References</a></li>
-      </ul>
-    </nav>
-
     <main id="top">
       <article>
 
         <h1>The Lantern Fox of Willowmere</h1>
         <p class="from">From WikiTales, the free encyclopedia of imagined stories</p>
 
-        <!-- Infobox: summary box floated on the right, like Wikipedia's -->
-        <aside class="infobox" aria-label="Story summary">
-          <h2>The Lantern Fox of Willowmere</h2>
-          <figure>
-            <img src="images/book-cover.svg" alt="Book cover showing a glowing lantern on a dark blue background" width="200" height="280">
-            <figcaption>Cover of the first illustrated edition</figcaption>
-          </figure>
-          <table>
-            <tr><th scope="row">Author</th><td>G. Hau</td></tr>
-            <tr><th scope="row">Genre</th><td>Fable, children's fiction</td></tr>
-            <tr><th scope="row">Setting</th><td>Willowmere and Hollowpine Wood</td></tr>
-            <tr><th scope="row">Protagonist</th><td>Ember</td></tr>
-            <tr><th scope="row">First told</th><td><time datetime="2026-12-01">December 1, 2026</time></td></tr>
-            <tr><th scope="row">Length</th><td>About 2,400 words</td></tr>
-            <tr><th scope="row">Moral</th><td>Small lights matter most in the dark</td></tr>
-          </table>
-        </aside>
+        <!-- Grid 1: intro text in one column, infobox in the other -->
+        <div class="intro-grid">
+          <div class="intro-text">
+            <p>
+              <strong>The Lantern Fox of Willowmere</strong> is a short
+              <a href="https://en.wikipedia.org/wiki/Fable" target="_blank" rel="noopener">fable</a>
+              about Ember, a young red fox who finds an abandoned miller's lantern and uses it to guide
+              lost travelers out of Hollowpine Wood during the longest night of winter. The story is
+              known for its quiet tone, its riverside village setting, and its message that
+              <em>even the smallest light can lead someone home</em>.
+            </p>
+            <p>
+              Told in the style of traditional animal tales, the story pairs Ember with an elderly owl
+              named Professor Thistlewick and a stubborn badger named Bramble. It has been retold as a
+              bedtime story, a picture book, and a school play.
+            </p>
 
-        <p>
-          <strong>The Lantern Fox of Willowmere</strong> is a short
-          <a href="https://en.wikipedia.org/wiki/Fable" target="_blank" rel="noopener">fable</a>
-          about Ember, a young red fox who finds an abandoned miller's lantern and uses it to guide
-          lost travelers out of Hollowpine Wood during the longest night of winter. The story is
-          known for its quiet tone, its riverside village setting, and its message that
-          <em>even the smallest light can lead someone home</em>.
-        </p>
-        <p>
-          Told in the style of traditional animal tales, the story pairs Ember with an elderly owl
-          named Professor Thistlewick and a stubborn badger named Bramble. It has been retold as a
-          bedtime story, a picture book, and a school play.
-        </p>
+            <section class="toc" aria-labelledby="toc-heading">
+              <h2 id="toc-heading">Contents</h2>
+              <ol>
+                <li><a href="#background">Background</a></li>
+                <li><a href="#plot">Plot</a></li>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#setting">Setting</a></li>
+                <li><a href="#themes">Themes</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#adaptations">Adaptations</a></li>
+                <li><a href="#reception">Reception</a></li>
+                <li><a href="#references">References</a></li>
+              </ol>
+            </section>
+          </div>
 
-        <section class="toc" aria-labelledby="toc-heading">
-          <h2 id="toc-heading">Contents</h2>
-          <ol>
-            <li><a href="#background">Background</a></li>
-            <li><a href="#plot">Plot</a></li>
-            <li><a href="#characters">Characters</a></li>
-            <li><a href="#setting">Setting</a></li>
-            <li><a href="#themes">Themes</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#adaptations">Adaptations</a></li>
-            <li><a href="#reception">Reception</a></li>
-            <li><a href="#references">References</a></li>
-          </ol>
-        </section>
+          <!-- Infobox: summary box in the right column of the intro grid -->
+          <aside class="infobox" aria-label="Story summary">
+            <h2>The Lantern Fox of Willowmere</h2>
+            <figure>
+              <img src="images/book-cover.svg" alt="Book cover showing a glowing lantern on a dark blue background" width="200" height="280">
+              <figcaption>Cover of the first illustrated edition</figcaption>
+            </figure>
+            <table>
+              <tr><th scope="row">Author</th><td>G. Hau</td></tr>
+              <tr><th scope="row">Genre</th><td>Fable, children's fiction</td></tr>
+              <tr><th scope="row">Setting</th><td>Willowmere and Hollowpine Wood</td></tr>
+              <tr><th scope="row">Protagonist</th><td>Ember</td></tr>
+              <tr><th scope="row">First told</th><td><time datetime="2026-12-01">December 1, 2026</time></td></tr>
+              <tr><th scope="row">Length</th><td>About 2,400 words</td></tr>
+              <tr><th scope="row">Moral</th><td>Small lights matter most in the dark</td></tr>
+            </table>
+          </aside>
+        </div>
 
         <section id="background">
           <h2>Background</h2>
@@ -209,30 +213,39 @@
         <section id="themes">
           <h2>Themes</h2>
 
-          <h3>Courage and kindness</h3>
-          <p>
-            The central theme is that kindness takes courage. Ember is small and inexperienced, but
-            she acts when larger animals will not.
-          </p>
-
-          <h3>Prejudice</h3>
-          <p>
-            Bramble's distrust of foxes reflects how reputations can follow someone unfairly. His
-            change of heart shows that judging others by their kind, rather than their actions, is
-            a mistake.
-          </p>
-
-          <h3>Light and darkness</h3>
-          <p>
-            The lantern is the story's main symbol. It stands for hope, guidance, and responsibility.
-            Readers often point out that the lantern is <mark>useless unless someone chooses to carry it</mark>,
-            which is the lesson of the whole fable.
-          </p>
+          <!-- Grid 2: three theme cards in equal columns -->
+          <div class="themes-grid">
+            <div class="theme-card">
+              <h3>Courage and kindness</h3>
+              <p>
+                The central theme is that kindness takes courage. Ember is small and inexperienced,
+                but she acts when larger animals will not.
+              </p>
+            </div>
+            <div class="theme-card">
+              <h3>Prejudice</h3>
+              <p>
+                Bramble's distrust of foxes reflects how reputations can follow someone unfairly. His
+                change of heart shows that judging others by their kind, rather than their actions,
+                is a mistake.
+              </p>
+            </div>
+            <div class="theme-card">
+              <h3>Light and darkness</h3>
+              <p>
+                The lantern is the story's main symbol. It stands for hope, guidance, and
+                responsibility. Readers often point out that the lantern is
+                <mark>useless unless someone chooses to carry it</mark>, which is the lesson of the
+                whole fable.
+              </p>
+            </div>
+          </div>
         </section>
 
         <section id="gallery">
           <h2>Gallery</h2>
           <p>Illustrations of the story's characters and places. Hover over a picture to enlarge it, or click one to learn more.</p>
+          <!-- Grid 3: picture gallery, 4 columns on desktop -->
           <div class="gallery">
             <figure data-info="The young red fox who finds Old Josiah&#39;s lantern and becomes its keeper.">
               <img src="images/lantern-fox.svg" alt="Ember the fox carrying a lantern at night" width="300" height="220">
@@ -285,21 +298,4 @@
           <h2>References</h2>
           <ol>
             <li>Hau, G. <cite>The Lantern Fox of Willowmere</cite>. WikiTales Original Stories, 2026.</li>
-            <li><cite>A Guide to Village Legends and Lantern Spirits</cite>. Fictional reference created for this entry.</li>
-            <li><cite>Animals in Fables: Tricksters and Heroes</cite>. Fictional reference created for this entry.</li>
-          </ol>
-        </section>
-
-      </article>
-    </main>
-  </div>
-
-  <footer>
-    <p>
-      This page is a work of fiction created for a class assignment by Gabriela Hau.
-      Last edited on <time datetime="2026-12-01">December 1, 2026</time>.
-    </p>
-  </footer>
-
-</body>
-</html>
+            <li><cite>A Guide to Village Legends and Lantern Spirits</cite>. Fictional reference created
